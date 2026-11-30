@@ -37,6 +37,7 @@ const pollQueue = () => {
         if(url.includes('queue')) {
             cy.wait('@queueTick').then(pollQueue);
         }
+        return;
     });
 };
 
