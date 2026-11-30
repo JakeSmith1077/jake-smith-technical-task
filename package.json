@@ -1,0 +1,24 @@
+{
+  "name": "jake-smith-technical-task",
+  "version": "1.0.0",
+  "description": "Technical task for Answer Digital",
+  "homepage": "https://github.com/JakeSmith1077/jake-smith-technical-task#readme",
+  "bugs": {
+    "url": "https://github.com/JakeSmith1077/jake-smith-technical-task/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JakeSmith1077/jake-smith-technical-task.git"
+  },
+  "license": "ISC",
+  "author": "Jake Smith",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run --browser chrome"
+  },
+  "dependencies": {
+    "cypress": "^16.4.0"
+  }
+}
