@@ -23,7 +23,7 @@ These two scripts can be found in the package.json file.
 ## Queue
 To handle the queue, I have utilised the cy.intercept functionality. This allows the test to keep checking the 'queue/*/tick' endpoint and break out once the user is out of the queue. To check this, the URL must not include the term 'queue' anymore.
 ``` javascript
-const pollQueue = ({ request }) => {
+const pollQueue = () => {
     cy.url().then((url) => {
         if(url.includes('queue')) {
             cy.wait('@queueTick').then(pollQueue);

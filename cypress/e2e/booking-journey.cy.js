@@ -32,7 +32,7 @@ const clickButton = (nameRegex) =>
     .click();
 
 // Poll queue functionality. Check the URL for if we're in the queue. If so, intercept queueTick until we're not.
-const pollQueue = ({ request }) => {
+const pollQueue = () => {
     cy.url().then((url) => {
         if(url.includes('queue')) {
             cy.wait('@queueTick').then(pollQueue);
